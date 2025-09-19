@@ -1,0 +1,86 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 배경 -->
+  <rect width="800" height="600" fill="#F5F5F5"/>
+  
+  <!-- 도로 네트워크 -->
+  <!-- 주요 도로들 -->
+  <path d="M0 200 L800 200" stroke="#E0E0E0" stroke-width="8"/>
+  <path d="M0 250 L800 250" stroke="#E0E0E0" stroke-width="6"/>
+  <path d="M0 350 L800 350" stroke="#E0E0E0" stroke-width="6"/>
+  <path d="M0 450 L800 450" stroke="#E0E0E0" stroke-width="8"/>
+  
+  <!-- 수직 도로들 -->
+  <path d="M150 0 L150 600" stroke="#E0E0E0" stroke-width="6"/>
+  <path d="M300 0 L300 600" stroke="#E0E0E0" stroke-width="8"/>
+  <path d="M500 0 L500 600" stroke="#E0E0E0" stroke-width="8"/>
+  <path d="M650 0 L650 600" stroke="#E0E0E0" stroke-width="6"/>
+  
+  <!-- 전북대학교 캠퍼스 영역 -->
+  <rect x="350" y="220" width="200" height="120" fill="#E3F2FD" stroke="#1976D2" stroke-width="2" rx="5"/>
+  <text x="450" y="285" font-family="Arial, sans-serif" font-size="14" fill="#1976D2" text-anchor="middle" font-weight="bold">전북대학교</text>
+  
+  <!-- 주요 건물들과 랜드마크 -->
+  <!-- 롯데백화점 -->
+  <rect x="120" y="380" width="60" height="40" fill="#FFE0B2" stroke="#FF9800" stroke-width="1" rx="3"/>
+  <text x="150" y="403" font-family="Arial, sans-serif" font-size="10" fill="#E65100" text-anchor="middle">롯데백화점</text>
+  
+  <!-- 전주역 -->
+  <rect x="80" y="480" width="50" height="30" fill="#F3E5F5" stroke="#9C27B0" stroke-width="1" rx="3"/>
+  <text x="105" y="498" font-family="Arial, sans-serif" font-size="9" fill="#6A1B9A" text-anchor="middle">전주역</text>
+  
+  <!-- 한옥마을 -->
+  <rect x="600" y="480" width="60" height="30" fill="#FFEBEE" stroke="#F44336" stroke-width="1" rx="3"/>
+  <text x="630" y="498" font-family="Arial, sans-serif" font-size="9" fill="#C62828" text-anchor="middle">한옥마을</text>
+  
+  <!-- 상권 지역들 -->
+  <!-- 정문상권 (전북대 정문 앞) -->
+  <circle cx="450" cy="350" r="35" fill="#FFF3E0" stroke="#FF9800" stroke-width="2"/>
+  <text x="450" y="355" font-family="Arial, sans-serif" font-size="12" fill="#E65100" text-anchor="middle" font-weight="bold">정문상권</text>
+  
+  <!-- 후문상권 -->
+  <circle cx="320" cy="280" r="25" fill="#FFF3E0" stroke="#FF9800" stroke-width="2"/>
+  <text x="320" y="285" font-family="Arial, sans-serif" font-size="10" fill="#E65100" text-anchor="middle">후문상권</text>
+  
+  <!-- 덕진동상권 -->
+  <circle cx="550" cy="320" r="30" fill="#FFF3E0" stroke="#FF9800" stroke-width="2"/>
+  <text x="550" y="325" font-family="Arial, sans-serif" font-size="11" fill="#E65100" text-anchor="middle">덕진동상권</text>
+  
+  <!-- 기타 상업지역들 -->
+  <circle cx="200" cy="300" r="20" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <text x="200" y="305" font-family="Arial, sans-serif" font-size="9" fill="#2E7D32" text-anchor="middle">상업지역</text>
+  
+  <circle cx="680" cy="280" r="18" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <text x="680" y="285" font-family="Arial, sans-serif" font-size="8" fill="#2E7D32" text-anchor="middle">상업지역</text>
+  
+  <!-- 지역명 표시 -->
+  <text x="100" y="50" font-family="Arial, sans-serif" font-size="16" fill="#424242" font-weight="bold">덕진구</text>
+  <text x="600" y="50" font-family="Arial, sans-serif" font-size="16" fill="#424242" font-weight="bold">완산구</text>
+  <text x="400" y="30" font-family="Arial, sans-serif" font-size="20" fill="#212121" font-weight="bold" text-anchor="middle">전주시</text>
+  
+  <!-- 도로명 표시 -->
+  <text x="20" y="195" font-family="Arial, sans-serif" font-size="10" fill="#666666">백제대로</text>
+  <text x="20" y="445" font-family="Arial, sans-serif" font-size="10" fill="#666666">전주천</text>
+  <text x="305" y="580" font-family="Arial, sans-serif" font-size="10" fill="#666666" transform="rotate(-90 305 580)">진북로</text>
+  <text x="505" y="580" font-family="Arial, sans-serif" font-size="10" fill="#666666" transform="rotate(-90 505 580)">대학로</text>
+  
+  <!-- 추가 세부 건물들 -->
+  <rect x="250" y="180" width="30" height="20" fill="#E1F5FE" stroke="#0277BD" stroke-width="1"/>
+  <text x="265" y="193" font-family="Arial, sans-serif" font-size="8" fill="#01579B" text-anchor="middle">아이피씨</text>
+  
+  <rect x="180" y="420" width="40" height="25" fill="#FCE4EC" stroke="#E91E63" stroke-width="1"/>
+  <text x="200" y="435" font-family="Arial, sans-serif" font-size="8" fill="#AD1457" text-anchor="middle">삼포장어</text>
+  
+  <rect x="520" y="180" width="35" height="20" fill="#F1F8E9" stroke="#689F38" stroke-width="1"/>
+  <text x="537" y="193" font-family="Arial, sans-serif" font-size="8" fill="#33691E" text-anchor="middle">카마호텔</text>
+  
+  <!-- 지하철/교통 표시 -->
+  <circle cx="105" cy="495" r="8" fill="#2196F3"/>
+  <text x="105" y="499" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle" font-weight="bold">1</text>
+  
+  <!-- 공원/녹지 -->
+  <ellipse cx="400" cy="150" rx="80" ry="30" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <text x="400" y="155" font-family="Arial, sans-serif" font-size="10" fill="#2E7D32" text-anchor="middle">덕진공원</text>
+  
+  <ellipse cx="650" cy="400" rx="60" ry="25" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <text x="650" y="405" font-family="Arial, sans-serif" font-size="9" fill="#2E7D32" text-anchor="middle">전주천</text>
+</svg>
